@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NEXORA | Checkout</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/checkout.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo"> NEXORA<span>.</span> </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="orders.html">Orders</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="search-box" id="searchBox">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search products..."
+              aria-label="Search products"
+            />
+
+            <button
+              class="search-close"
+              id="searchClose"
+              aria-label="Clear search"
+              type="button"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <button
+            class="search-toggle"
+            id="searchToggle"
+            aria-label="Open search"
+            aria-expanded="false"
+            type="button"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <a href="login.html" class="login-link">
+            <i class="fa-regular fa-user"></i>
+            <span>Login</span>
+          </a>
+
+          <a href="cart.html" class="cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Cart</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          type="button"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="mobile-search" id="mobileSearch">
+        <div class="mobile-search-inner">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input
+            type="text"
+            id="mobileSearchInput"
+            placeholder="What are you looking for?"
+            aria-label="Search products"
+          />
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+          <p class="menu-label">NAVIGATION</p>
+
+          <a href="index.html">
+            <span>Home</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="products.html">
+            <span>Products</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="wishlist.html">
+            <span>Wishlist</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="orders.html">
+            <span>Orders</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <div class="mobile-menu-bottom">
+            <a href="login.html">
+              <i class="fa-regular fa-user"></i>
+              Login
+            </a>
+
+            <a href="cart.html">
+              <i class="fa-solid fa-bag-shopping"></i>
+              My Cart
+            </a>
+          </div>
+
+          <p class="menu-footer">NEXORA — TECHNOLOGY REDEFINED.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="checkout-page">
+        <div class="checkout-heading">
+          <div>
+            <p class="checkout-eyebrow">ALMOST YOURS</p>
+            <h1>Checkout<span>.</span></h1>
+            <p>Complete your information and place your order.</p>
+          </div>
+
+          <a href="cart.html" class="back-to-cart">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Cart
+          </a>
+        </div>
+
+        <div class="checkout-layout">
+          <section class="checkout-form-card">
+            <div class="checkout-card-heading">
+              <div class="checkout-icon">
+                <i class="fa-regular fa-user"></i>
+              </div>
+
+              <div>
+                <h2>Billing Information</h2>
+                <p>Enter your personal details below.</p>
+              </div>
+            </div>
+
+            <form id="checkoutForm" novalidate>
+              <div class="checkout-form-row">
+                <div class="checkout-form-group">
+                  <label for="firstName">First Name</label>
+
+                  <input
+                    type="text"
+                    id="firstName"
+                    placeholder="Your first name"
+                  />
+
+                  <small id="firstNameError"></small>
+                </div>
+
+                <div class="checkout-form-group">
+                  <label for="lastName">Last Name</label>
+
+                  <input
+                    type="text"
+                    id="lastName"
+                    placeholder="Your last name"
+                  />
+
+                  <small id="lastNameError"></small>
+                </div>
+              </div>
+
+              <div class="checkout-form-group">
+                <label for="email">Email Address</label>
+
+                <div class="checkout-input-icon">
+                  <i class="fa-regular fa-envelope"></i>
+
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="example@email.com"
+                  />
+                </div>
+
+                <small id="emailError"></small>
+              </div>
+
+              <div class="checkout-form-group">
+                <label for="phone">Phone Number</label>
+
+                <div class="checkout-input-icon">
+                  <i class="fa-solid fa-phone"></i>
+
+                  <input
+                    type="tel"
+                    id="phone"
+                    placeholder="+994 50 123 45 67"
+                  />
+                </div>
+
+                <small id="phoneError"></small>
+              </div>
+
+              <div class="checkout-form-group">
+                <label for="address">Delivery Address</label>
+
+                <div class="checkout-input-icon address-input">
+                  <i class="fa-solid fa-location-dot"></i>
+
+                  <textarea
+                    id="address"
+                    rows="4"
+                    placeholder="Enter your full delivery address"
+                  ></textarea>
+                </div>
+
+                <small id="addressError"></small>
+              </div>
+
+              <button type="submit" class="place-order-btn" id="placeOrder">
+                Place Order
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </form>
+          </section>
+
+          <aside class="checkout-summary">
+            <div class="summary-heading">
+              <h2>Your Order</h2>
+              <span id="summaryItemCount">0 items</span>
+            </div>
+
+            <div class="checkout-items" id="checkoutItems"></div>
+
+            <div class="empty-checkout" id="emptyCheckout" hidden>
+              <i class="fa-solid fa-bag-shopping"></i>
+              <h3>Your cart is empty</h3>
+              <p>Add products before placing an order.</p>
+              <a href="products.html">Explore Products</a>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="checkoutSubtotal">$0.00</strong>
+            </div>
+
+            <div class="summary-row">
+              <span>Discount</span>
+              <strong class="discount-value" id="checkoutDiscount">
+                -$0.00
+              </strong>
+            </div>
+
+            <div class="summary-row">
+              <span>Shipping</span>
+              <strong class="shipping-value">Free</strong>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-total">
+              <span>Total</span>
+              <strong id="checkoutTotal">$0.00</strong>
+            </div>
+
+            <div class="secure-checkout">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Secure Checkout</span>
+            </div>
+          </aside>
+        </div>
+
+        <section class="order-success" id="orderSuccess" hidden>
+          <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+          </div>
+
+          <p class="checkout-eyebrow">THANK YOU FOR YOUR ORDER</p>
+
+          <h2>Order Placed Successfully!</h2>
+
+          <p>Your order has been received. Thank you for choosing NEXORA.</p>
+
+          <div class="success-details">
+            <div>
+              <span>Order ID</span>
+              <strong id="successOrderId"></strong>
+            </div>
+
+            <div>
+              <span>Customer</span>
+              <strong id="successCustomer"></strong>
+            </div>
+
+            <div>
+              <span>Total</span>
+              <strong id="successTotal"></strong>
+            </div>
+          </div>
+
+          <div class="success-buttons">
+            <a href="./orders.html" class="view-orders-btn"> View Orders </a>
+
+            <a href="./index.html" class="continue-shopping-btn">
+              Continue Shopping
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-main">
+            <div class="footer-brand">
+              <a href="index.html" class="footer-logo">
+                NEXORA<span>.</span>
+              </a>
+
+              <p>Technology That Moves You Forward.</p>
+            </div>
+
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="products.html">Products</a>
+              <a href="wishlist.html">Wishlist</a>
+              <a href="cart.html">Cart</a>
+            </div>
+
+            <div class="footer-socials">
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a
+                href="https://facebook.com/"
+                target="_blank"
+                aria-label="Facebook"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a href="https://x.com/" target="_blank" aria-label="X">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+
+              <a
+                href="https://youtube.com/"
+                target="_blank"
+                aria-label="YouTube"
+              >
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2026 NEXORA. All rights reserved.</p>
+            <span>Premium Electronics Store</span>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./checkout.js"></script>
+  </body>
+</html>

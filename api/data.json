@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "iPhone 16 Pro Max",
+      "price": 2199,
+      "category": "Phones",
+      "description": "Apple iPhone with a premium titanium design, advanced camera system and powerful A18 Pro chip.",
+      "image": "./images/iphone-15-pro-max.png",
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S25 Ultra",
+      "price": 1999,
+      "category": "Phones",
+      "description": "Samsung flagship smartphone with an advanced camera, S Pen and powerful Galaxy AI features.",
+      "image": "./images/samsung-s25-ultra.png",
+      "stock": 8
+    },
+    {
+      "id": 3,
+      "name": "MacBook Air",
+      "price": 2499,
+      "category": "Laptops",
+      "description": "Apple MacBook with a slim design, powerful performance and a high-quality Retina display.",
+      "image": "./images/macbook-air-m4.png",
+      "stock": 6
+    },
+    {
+      "id": 4,
+      "name": "HP Laptop",
+      "price": 1299,
+      "category": "Laptops",
+      "description": "HP laptop with a colorful display, comfortable keyboard and reliable everyday performance.",
+      "image": "./images/asus-rog-strix.png",
+      "stock": 5
+    },
+    {
+      "id": 5,
+      "name": "Samsung Galaxy Watch",
+      "price": 499,
+      "category": "Watches",
+      "description": "Samsung smartwatch with fitness tracking, health monitoring and a modern round display.",
+      "image": "./images/WatchSamSung.png",
+      "stock": 15
+    },
+    {
+      "id": 6,
+      "name": "JBL Wireless Headphones",
+      "price": 299,
+      "category": "Headphones",
+      "description": "JBL wireless over-ear headphones with powerful bass, comfortable ear cushions and clear sound.",
+      "image": "./images/JBL.png",
+      "stock": 7
+    },
+    {
+      "id": 7,
+      "name": "Apple Watch Ultra",
+      "price": 899,
+      "category": "Watches",
+      "description": "Apple smartwatch with a rugged titanium design, advanced fitness tracking and a bright display.",
+      "image": "./images/apple-watch-series-10.png",
+      "stock": 9
+    },
+    {
+      "id": 8,
+      "name": "PlayStation DualSense Spider-Man Controller",
+      "price": 199,
+      "category": "Gaming",
+      "description": "Special edition PlayStation 5 wireless controller featuring a Spider-Man inspired design.",
+      "image": "./images/PS5Controller.png",
+      "stock": 4
+    },
+    {
+      "id": 9,
+      "name": "Sony WH-1000XM5",
+      "price": 399,
+      "category": "Headphones",
+      "description": "Sony wireless noise-cancelling headphones with premium sound quality, long battery life and comfortable design.",
+      "image": "./images/sony-wh1000xm5.png",
+      "stock": 6
+    },
+    {
+      "id": 10,
+      "name": "PlayStation 5 Slim",
+      "price": 1099,
+      "category": "Gaming",
+      "description": "Sony PlayStation 5 Slim gaming console with stunning graphics, fast loading times and immersive gameplay.",
+      "image": "./images/ps5-slim.png",
+      "stock": 5
+    },
+    {
+      "id": 11,
+      "name": "iPad Pro 13-inch",
+      "price": 1599,
+      "category": "Tablets",
+      "description": "Apple iPad Pro with an Ultra Retina XDR display, powerful M4 chip and premium slim design.",
+      "image": "./images/ipad-pro.png",
+      "stock": 7
+    },
+    {
+      "id": 12,
+      "name": "Logitech G Pro X Superlight",
+      "price": 349,
+      "category": "Gaming",
+      "description": "Logitech lightweight wireless gaming mouse with high precision, fast response and ergonomic design.",
+      "image": "./images/logitech-g-pro.png",
+      "stock": 12
+    }
+  ]
+}

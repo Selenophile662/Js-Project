@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NEXORA | Premium Electronics</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo"> NEXORA<span>.</span> </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="orders.html">Orders</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="search-box" id="searchBox">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search products..."
+              aria-label="Search products"
+            />
+
+            <button
+              class="search-close"
+              id="searchClose"
+              aria-label="Clear search"
+              type="button"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <button
+            class="search-toggle"
+            id="searchToggle"
+            aria-label="Open search"
+            aria-expanded="false"
+            type="button"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <a href="login.html" class="login-link">
+            <i class="fa-regular fa-user"></i>
+            <span>Login</span>
+          </a>
+
+          <a href="cart.html" class="cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Cart</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          type="button"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <div class="mobile-search" id="mobileSearch">
+        <div class="mobile-search-inner">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input
+            type="text"
+            id="mobileSearchInput"
+            placeholder="What are you looking for?"
+            aria-label="Search products"
+          />
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+          <p class="menu-label">NAVIGATION</p>
+
+          <a href="index.html" class="active">
+            <span>Home</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="products.html">
+            <span>Products</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="wishlist.html">
+            <span>Wishlist</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="orders.html">
+            <span>Orders</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <div class="mobile-menu-bottom">
+            <a href="login.html">
+              <i class="fa-regular fa-user"></i>
+              Login
+            </a>
+
+            <a href="cart.html">
+              <i class="fa-solid fa-bag-shopping"></i>
+              My Cart
+            </a>
+          </div>
+
+          <p class="menu-footer">NEXORA — TECHNOLOGY REDEFINED.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-slides">
+          <article class="hero-slide active">
+            <div class="hero-copy">
+              <p class="eyebrow">NEXT GENERATION TECHNOLOGY</p>
+
+              <h1>
+                Discover the
+                <span>Future.</span>
+              </h1>
+
+              <p class="hero-description">
+                Experience cutting-edge technology with premium quality.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                  Shop Now
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="#products" class="btn btn-outline">
+                  Explore Products
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual hero-visual-one"></div>
+          </article>
+
+          <article class="hero-slide">
+            <div class="hero-copy">
+              <p class="eyebrow">POWER MEETS PERFORMANCE</p>
+
+              <h1>
+                Make It
+                <span>Powerful.</span>
+              </h1>
+
+              <p class="hero-description">
+                Upgrade your setup with performance that keeps up with you.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                  Explore Laptops
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="#products" class="btn btn-outline"> Discover More </a>
+              </div>
+            </div>
+
+            <div class="hero-visual hero-visual-two"></div>
+          </article>
+
+          <article class="hero-slide">
+            <div class="hero-copy">
+              <p class="eyebrow">YOUR SOUND. YOUR WORLD.</p>
+
+              <h1>
+                Feel Every
+                <span>Beat.</span>
+              </h1>
+
+              <p class="hero-description">
+                Discover immersive sound and premium everyday comfort.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                  Shop Audio
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="#products" class="btn btn-outline">
+                  Explore Products
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual hero-visual-three"></div>
+          </article>
+
+          <article class="hero-slide">
+            <div class="hero-copy">
+              <p class="eyebrow">READY. PLAYER. ONE.</p>
+
+              <h1>
+                Level Up Your
+                <span>Game.</span>
+              </h1>
+
+              <p class="hero-description">
+                Bring your gaming world to life with next-level gear.
+              </p>
+
+              <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                  Shop Gaming
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="#products" class="btn btn-outline">
+                  Explore Products
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-visual hero-visual-four"></div>
+          </article>
+        </div>
+
+        <button
+          class="slider-arrow slider-prev"
+          id="sliderPrev"
+          aria-label="Previous slide"
+          type="button"
+        >
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <button
+          class="slider-arrow slider-next"
+          id="sliderNext"
+          aria-label="Next slide"
+          type="button"
+        >
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="slider-dots">
+          <button
+            class="dot active"
+            aria-label="Slide 1"
+            type="button"
+          ></button>
+          <button class="dot" aria-label="Slide 2" type="button"></button>
+          <button class="dot" aria-label="Slide 3" type="button"></button>
+          <button class="dot" aria-label="Slide 4" type="button"></button>
+        </div>
+      </section>
+
+      <section class="benefits">
+        <article class="benefit-card">
+          <i class="fa-solid fa-truck-fast"></i>
+          <div>
+            <h3>Free Shipping</h3>
+            <p>On orders over $50</p>
+          </div>
+        </article>
+        <article class="benefit-card">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div>
+            <h3>Secure Payment</h3>
+            <p>100% secure checkout</p>
+          </div>
+        </article>
+        <article class="benefit-card">
+          <i class="fa-solid fa-headset"></i>
+          <div>
+            <h3>24/7 Support</h3>
+            <p>Always here to help</p>
+          </div>
+        </article>
+        <article class="benefit-card">
+          <i class="fa-solid fa-tag"></i>
+          <div>
+            <h3>Best Prices</h3>
+            <p>Unbeatable deals</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="products-section" id="products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CURATED FOR YOU</p>
+            <h2>Explore Our Collection<span>.</span></h2>
+            <p class="section-subtitle">
+              Discover technology designed to elevate your everyday life.
+            </p>
+          </div>
+
+          <a href="products.html" class="view-all">
+            View All <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+        <div class="category-filter" id="categoryFilter"></div>
+        <div class="product-grid" id="productGrid"></div>
+
+        <template id="productTemplate">
+          <article class="product-card">
+            <div class="product-card-top">
+              <span class="product-category"></span>
+
+              <button
+                class="wishlist-button"
+                type="button"
+                aria-label="Add to wishlist"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+
+            <div class="product-image">
+              <img src="" alt="" />
+            </div>
+
+            <div class="product-info">
+              <h3 class="product-name"></h3>
+
+              <p class="product-description"></p>
+
+              <div class="product-bottom">
+                <div>
+                  <p class="product-stock"></p>
+                  <p class="product-price"></p>
+                </div>
+
+                <button class="add-button" type="button">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </template>
+
+        <div class="product-modal" id="productModal">
+          <div class="product-modal-content">
+            <button
+              class="modal-close"
+              id="modalClose"
+              type="button"
+              aria-label="Close modal"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="modal-image">
+              <img id="modalImage" src="" alt="" />
+            </div>
+
+            <div class="modal-info">
+              <p class="modal-category" id="modalCategory"></p>
+
+              <h2 id="modalName"></h2>
+
+              <p class="modal-price" id="modalPrice"></p>
+
+              <p class="modal-stock" id="modalStock"></p>
+
+              <p class="modal-description" id="modalDescription"></p>
+
+              <div class="modal-buttons">
+                <button
+                  class="modal-add-button"
+                  id="modalAddToCart"
+                  type="button"
+                >
+                  <i class="fa-solid fa-bag-shopping"></i>
+                  Add to Cart
+                </button>
+
+                <button
+                  class="modal-wishlist-button"
+                  id="modalWishlist"
+                  type="button"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-main">
+            <div class="footer-brand">
+              <a href="index.html" class="footer-logo">NEXORA<span>.</span></a>
+              <p>Technology That Moves You Forward.</p>
+            </div>
+
+            <div class="footer-links">
+              <a href="index.html">Home</a>
+              <a href="products.html">Products</a>
+              <a href="wishlist.html">Wishlist</a>
+              <a href="cart.html">Cart</a>
+            </div>
+
+            <div class="footer-socials">
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="https://facebook.com/"
+                target="_blank"
+                aria-label="Facebook"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://x.com/" target="_blank" aria-label="X">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a
+                href="https://youtube.com/"
+                target="_blank"
+                aria-label="YouTube"
+              >
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2026 NEXORA. All rights reserved.</p>
+            <span>Premium Electronics Store</span>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./app.js"></script>
+    <script src="./drag-cart.js"></script>
+  </body>
+</html>
